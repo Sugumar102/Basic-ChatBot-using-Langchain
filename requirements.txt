@@ -1,0 +1,13 @@
+langchain_google_genai
+langchain
+langserve
+dotenv
+fastapi
+streamlit
+langchain_community
+Ollama
+uvicorn
+sse_starlette
+beautifulsoup4
+faiss-cpu
+chroma

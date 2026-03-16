@@ -1,0 +1,35 @@
+Python core basics encompass the fundamental concepts of the Python programming language, including variables, data types, control flow, and functions, which form the foundation for all Python applications. 
+3RI Technologies Pvt Ltd
+3RI Technologies Pvt Ltd
+ +1
+Setting Up Your Environment
+To start coding in Python, you need to:
+Install Python: Download and install the latest version from the official Python website.
+Choose a code editor: Use an Integrated Development Environment (IDE) like VS Code or PyCharm, or simply the built-in IDLE, to write and run your code.
+Write and execute code: Python is an interpreted language, meaning code can be run line by line in an interactive interpreter (REPL) or executed from a Python file (ending with .py). 
+GeeksforGeeks
+GeeksforGeeks
+ +3
+Core Concepts
+Syntax and Indentation: Python is known for its simple, readable syntax that often uses English-like words. It uses indentation (whitespace) to define code blocks, unlike other languages that use curly braces.
+Variables and Data Types: Variables act as containers for storing data. Python is dynamically typed, so you don't need to declare the type explicitly; the interpreter determines it at runtime.
+Common Data Types:
+int: Whole numbers (e.g., 10, 100).
+float: Decimal numbers (e.g., 3.14, 0.5).
+str: Text or strings (e.g., "hello", 'Python').
+bool: Boolean values (True or False).
+Operators: These are symbols used to perform operations on values and variables, such as arithmetic (+, -, *, /), comparison (==, !=, <), and logical (and, or, not) operations.
+Control Flow: This determines the order in which the program's code is executed.
+Conditional Statements: if, elif, else statements allow the program to make decisions based on conditions.
+Loops: for loops iterate over a sequence (like a list or string), and while loops continue to execute as long as a certain condition is True.
+Functions: Functions are blocks of reusable code that perform specific tasks, making code modular and organized. They are defined using the def keyword and can accept arguments and return values.
+Data Structures: Python includes built-in complex data types for organizing data.
+Lists: Ordered collections of items that are mutable (changeable).
+Tuples: Ordered collections of items that are immutable (cannot be changed after creation).
+Dictionaries: Unordered collections of data stored in key: value pairs.
+Sets: Unordered collections of unique items (no duplicates).
+Object-Oriented Programming (OOP): Python supports OOP, a paradigm that uses classes (blueprints) and objects (instances of classes) to structure code and model real-world concepts, featuring principles like inheritance and encapsulation.
+Modules and Packages: Modules are simply Python files (.py) containing reusable code. Packages are collections of modules, which allow you to organize large projects and use external libraries from sources like the Python Package Index (PyPI). 
+GeeksforGeeks
+GeeksforGeeks
+ +11
